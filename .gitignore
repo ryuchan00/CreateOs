@@ -1,0 +1,5 @@
+*.o
+*.bin
+*.iso
+iso/boot/createos.bin
+iso/boot/grub/grub.cfg
